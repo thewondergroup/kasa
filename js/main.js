@@ -110,8 +110,9 @@ document.addEventListener('DOMContentLoaded', function () {
     window.addEventListener('scroll', function () { requestAnimationFrame(spy); clearTimeout(settle); settle = setTimeout(spy, 450); }, { passive: true });
     spy();
   }
-  var here = location.pathname.split('/').pop() || 'index.html';
+  var norm = function (p) { return p.replace(/index\.html$/, '').replace(/\/?$/, '/'); };
+  var here = norm(location.pathname);
   document.querySelectorAll('.nav a').forEach(function (a) {
-    if (a.getAttribute('href') === here) a.classList.add('on');
+    try { if (norm(new URL(a.href).pathname) === here) a.classList.add('on'); } catch (e) {}
   });
 });
