@@ -190,3 +190,12 @@ article.card[style*="padding:0"] .ph-media{border-radius:0}
 .mural-strip{background-size:cover;background-position:50% 30%;animation-name:kk-mural-pan-y}
 @keyframes kk-mural-pan-y{from{background-position:50% 15%}to{background-position:50% 85%}}
 @media (max-width:860px){.mural-strip{background-size:auto 100%;animation-name:kk-mural-pan}}
+
+/* ---- FAQs ---- */
+.faq{border-bottom:1px solid #EADFCB}
+.faq:first-child{border-top:1px solid #EADFCB}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font:600 19px/1.35 "DM Sans",sans-serif;color:#3F2160}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font:400 30px/1 "Fraunces",serif;color:#EC6D13;flex:none;transition:transform .25s ease}
+.faq[open] summary::after{transform:rotate(45deg)}
+.faq p{margin:0 0 24px;font-size:17px;line-height:1.65;color:#4A3A5F;max-width:760px}
