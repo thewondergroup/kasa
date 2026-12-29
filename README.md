@@ -19,3 +19,9 @@ Static HTML site, no build step. Upload the whole folder to the GitHub repo and 
 6. **Forms** — the contact and Klub sign-up forms don't submit anywhere yet. Point them at Formspree / Google Sheets / whatever the client uses.
 7. A larger/SVG logo would look sharper on retina screens (current file is 189px wide).
 8. Facebook link in the footer is a placeholder.
+
+
+## URLs (Dec 2026)
+Pages live at the same addresses as the old WordPress site: `/bakery/`, `/grab-go/`, `/our-menu/`, `/kasa-klub/`, `/about-us/`, `/gallery/`, `/contact-us/` (plus new `/ube/` and `/restaurant-bar/`).
+Old-only addresses (`/delivery/`, `/tapastuesdays/`, `/kasa-klub-perks/`, `/index.php/...`, `/portfolio-category/...`) are redirect stubs. Menu PDFs sit at their old `wp-content/uploads/...` paths.
+`404.html` catches anything else. Canonical host is `https://kasaandkin.co.uk/` (no www), matching the old site.

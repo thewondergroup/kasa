@@ -199,3 +199,12 @@ article.card[style*="padding:0"] .ph-media{border-radius:0}
 .faq summary::after{content:"+";font:400 30px/1 "Fraunces",serif;color:#EC6D13;flex:none;transition:transform .25s ease}
 .faq[open] summary::after{transform:rotate(45deg)}
 .faq p{margin:0 0 24px;font-size:17px;line-height:1.65;color:#4A3A5F;max-width:760px}
+
+/* ---- gallery ---- */
+.g-grid{columns:3;column-gap:18px}
+.g-item{margin:0 0 18px;break-inside:avoid;border-radius:14px;overflow:hidden;background:#EFE4D2;position:relative}
+.g-item img{width:100%;height:auto;display:block}
+.g-item figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 16px 12px;font-size:14px;line-height:1.4;color:#FBF6EE;background:linear-gradient(180deg,rgba(42,26,63,0),rgba(42,26,63,0.78));opacity:0;transition:opacity .25s ease}
+.g-item:hover figcaption,.g-item:focus-within figcaption{opacity:1}
+@media (max-width:1100px){.g-grid{columns:2}}
+@media (max-width:700px){.g-grid{columns:1}.g-item figcaption{opacity:1}}

@@ -27,7 +27,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=20261210144405">
+<link rel="stylesheet" href="css/style.css?v=20261229093200">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -102,6 +102,12 @@
      ],
      "opens": "17:30",
      "closes": "22:00"
+    },
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": "Sunday",
+     "opens": "17:30",
+     "closes": "20:00"
     }
    ],
    "image": [
@@ -111,7 +117,7 @@
    ],
    "logo": "https://kasaandkin.co.uk/images/logo.png",
    "sameAs": [
-    "https://instagram.com/kasaandkin"
+    "https://www.instagram.com/kasaandkin/"
    ],
    "founder": [
     {
@@ -183,6 +189,51 @@
    "publisher": {
     "@id": "https://kasaandkin.co.uk/#restaurant"
    }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What kind of food does Kasa & Kin serve?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Kasa & Kin serves Filipino food made for sharing: dishes such as pork sisig, beef kare kare, crispy pork pata, duck adobo and chicken inasal from a live-fire grill, alongside a Filipino bakery and patisserie, ube desserts and Filipino cocktails."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where is Kasa & Kin?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Kasa & Kin is at 52–53 Poland Street, Soho, London W1F 7NQ, about a three-minute walk from Oxford Circus Tube station."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is Kasa & Kin known for?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Kasa & Kin is known as the home of ube in London. Ube, the purple yam of the Philippines, appears in the Ube Tsunami Cheesecake, the Ube Tasting Plate, Halo Halo, the Ube Martini, ube lattes and the bakery's ube bakes."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What does Kasa & Kin mean?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Kasa means home, a place of family history, heritage and memories, and Kin means one's family and relations."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I book a table at Kasa & Kin?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Book online through the Kasa & Kin reservations page, call 020 7287 5400 or email reservations@kasaandkin.co.uk."
+     }
+    }
+   ]
   }
  ]
 }
@@ -260,7 +311,7 @@
     </div>
     <a href="grab-go/" class="cols2" style="display:grid;grid-template-columns:repeat(2, minmax(0, 1fr));gap:24px;align-items:center;background:#3F2160;color:#FBF6EE;border-radius:16px;padding:28px 36px">
       <span style="display:flex;flex-direction:column;gap:6px"><span class="eyebrow" style="color:#E89A2C">Grab &amp; Go</span><span class="h-display" style="font-size:28px;color:#FBF6EE">In a rush? Lunch boxes, bakes and sweet things to go.</span></span>
-      <span style="justify-self:end;font-weight:600;font-size:16px;color:#E89A2C">In store or on Uber Eats →</span>
+      <span style="justify-self:end;font-weight:600;font-size:16px;color:#E89A2C">To take away or delivered →</span>
     </a>
   </div>
 </section>
@@ -332,7 +383,7 @@
     <div style="display:flex;flex-direction:column;gap:24px">
       <p class="eyebrow" style="margin:0;color:#E89A2C">Kasa Klub · Dine &amp; Groove</p>
       <h2 class="h-display sec-h" style="font-size:56px;line-height:1.04;color:#FBF6EE">Filipino food, live music, one long table.</h2>
-      <p style="margin:0;font-size:18px;line-height:1.6;color:rgba(251,246,238,0.85)">Once a month we turn the lights down and the volume up: a set menu, emerging Filipino and London talent on the mic, and a room full of kin. Members get first dibs and perks all year.</p>
+      <p style="margin:0;font-size:18px;line-height:1.6;color:rgba(251,246,238,0.85)">On Klub nights we turn the lights down and the volume up: a Filipino dinner, live performers and a room full of kin. Join the Kasa Klub to hear about the next one first.</p>
       <div style="display:flex;gap:14px;flex-wrap:wrap">
         <a href="kasa-klub/" class="btn btn-gold">Next Klub night</a>
         <a href="https://www.toasttab.com/kasa-and-kin/rewardsSignup" class="btn btn-ghost" target="_blank" rel="noopener">Join the Kasa Klub</a>
@@ -365,6 +416,8 @@
   </div>
 </section>
 
+<section class="faq-sec" id="faq" style="background:#F3EBDD;padding:88px 0"><div class="wrap" style="display:flex;flex-direction:column;gap:28px;max-width:900px"><div style="display:flex;flex-direction:column;gap:12px"><p class="eyebrow" style="margin:0;color:#7A4FB0">Questions</p><h2 class="h-display sec-h" style="font-size:48px;line-height:1.05;color:#3F2160;margin:0">Frequently asked</h2></div><div><details class="faq"><summary>What kind of food does Kasa &amp; Kin serve?</summary><p>Kasa &amp; Kin serves Filipino food made for sharing: dishes such as pork sisig, beef kare kare, crispy pork pata, duck adobo and chicken inasal from a live-fire grill, alongside a Filipino bakery and patisserie, ube desserts and Filipino cocktails.</p></details><details class="faq"><summary>Where is Kasa &amp; Kin?</summary><p>Kasa &amp; Kin is at 52–53 Poland Street, Soho, London W1F 7NQ, about a three-minute walk from Oxford Circus Tube station.</p></details><details class="faq"><summary>What is Kasa &amp; Kin known for?</summary><p>Kasa &amp; Kin is known as the home of ube in London. Ube, the purple yam of the Philippines, appears in the Ube Tsunami Cheesecake, the Ube Tasting Plate, Halo Halo, the Ube Martini, ube lattes and the bakery&#x27;s ube bakes.</p></details><details class="faq"><summary>What does Kasa &amp; Kin mean?</summary><p>Kasa means home, a place of family history, heritage and memories, and Kin means one&#x27;s family and relations.</p></details><details class="faq"><summary>How do I book a table at Kasa &amp; Kin?</summary><p>Book online through the Kasa &amp; Kin reservations page, call 020 7287 5400 or email reservations@kasaandkin.co.uk.</p></details></div></div></section>
+
 <!-- ===== VISIT ===== -->
 <section id="visit" class="wrap" style="padding-top:104px;padding-bottom:104px">
   <div class="cols2" style="display:grid;grid-template-columns:repeat(2, minmax(0, 1fr));gap:64px;align-items:start">
@@ -381,7 +434,7 @@
         </div>
         <div style="display:flex;flex-direction:column;gap:10px">
           <h3 class="eyebrow" style="margin:0;color:#3F2160">Dinner</h3>
-          <div class="hours"><span>Mon – Wed</span><span>5:30 – 9pm</span><span>Thu – Sat</span><span>5:30 – 10pm</span></div>
+          <div class="hours"><span>Mon – Wed</span><span>5:30 – 9pm</span><span>Thu – Sat</span><span>5:30 – 10pm</span><span>Sunday</span><span>5:30 – 8pm</span></div>
         </div>
       </div>
       <div style="display:flex;gap:14px;flex-wrap:wrap">
@@ -409,9 +462,9 @@
       </div>
       <div style="display:flex;flex-direction:column;gap:10px">
         <span class="eyebrow" style="color:#FBF6EE">Follow</span>
-        <a href="https://instagram.com/kasaandkin">Instagram @kasaandkin</a>
-        <a href="https://www.facebook.com">Facebook</a>
-        <a href="https://www.ubereats.com">Uber Eats</a>
+        <a href="https://www.instagram.com/kasaandkin/">Instagram @kasaandkin</a>
+        <a href="https://deliveroo.co.uk/menu/london/soho/kasa-and-kin" target="_blank" rel="noopener">Order on Deliveroo</a>
+        <a href="gallery/">Gallery</a>
       </div>
     </div>
     <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;border-top:1px solid rgba(217,203,239,0.2);padding-top:24px;font-size:13px;opacity:0.7">
@@ -433,6 +486,6 @@
     <button class="kk-pop-later" type="button">Maybe later</button>
   </div>
 </aside>
-<script src="js/main.js?v=20261210144405"></script>
+<script src="js/main.js?v=20261229093200"></script>
 </body>
 </html>
